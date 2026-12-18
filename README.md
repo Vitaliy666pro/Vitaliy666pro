@@ -9,7 +9,6 @@ Cohort analysis · LTV and revenue forecasting · Budget allocation · Growth, U
 ## Focus
 
 - Subscription LTV and revenue forecasting
-- Survival modelling (sBG), cohort analysis and forecast calibration
 - Unit economics and A/B testing for user-acquisition decisions
 - Production ML on Databricks, BigQuery and GCP
 - LLM-agent engineering: custom agents, skills and MCP integrations
@@ -19,10 +18,6 @@ Cohort analysis · LTV and revenue forecasting · Budget allocation · Growth, U
 **Data Scientist, ALMUS** · Dec 2021 – present
 
 Previously: BP Mobile, System Technologies and AT Consulting.
-
-## Selected work
-
-[**The Chronicler**](https://github.com/Vitaliy666pro/the-chronicler) — source-grounded RAG with citation verification, refusal handling and reproducible retrieval/LLM evaluation.
 
 ## Stack
 
