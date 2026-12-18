@@ -1,8 +1,8 @@
 # Vitaliy Borzov
 
-**Senior Data Scientist · 9+ years in Data Science and Machine Learning**
+**Senior Data Scientist · Subscription app economics**
 
-At ALMUS, I work on LTV and revenue forecasting for subscription mobile apps. The forecasting system covers 43 apps and runs daily on Databricks (GCP); forecasts are written to BigQuery for user-acquisition decisions.
+Cohort analysis · LTV and revenue forecasting · Budget allocation · Growth, UA & monetization research
 
 [Email](mailto:vb.tdatas@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vitaliy-borzov-81b975174/) · [Kaggle](https://www.kaggle.com/digitalchaos666)
 
