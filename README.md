@@ -16,7 +16,3 @@ Cohort analysis · LTV and revenue forecasting · Budget allocation · Growth, U
 ## Stack
 
 `Python` · `SQL` · `PySpark` · `Databricks` · `BigQuery` · `Airflow` · `Tableau` · `scikit-learn` · `XGBoost` · `CatBoost` · `LightGBM` · `Claude Code / LLM agents`
-
-## Kaggle
-
-Competitions Expert · highest rank **919 of 210K+** · Porto Seguro 40th of 5,156 teams · March ML Mania 2026 61st of 3,462.
