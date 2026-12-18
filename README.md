@@ -13,12 +13,6 @@ Cohort analysis · LTV and revenue forecasting · Budget allocation · Growth, U
 - Production ML on Databricks, BigQuery and GCP
 - LLM-agent engineering: custom agents, skills and MCP integrations
 
-## Currently
-
-**Data Scientist, ALMUS** · Dec 2021 – present
-
-Previously: BP Mobile, System Technologies and AT Consulting.
-
 ## Stack
 
 `Python` · `SQL` · `PySpark` · `Databricks` · `BigQuery` · `Airflow` · `Tableau` · `scikit-learn` · `XGBoost` · `CatBoost` · `LightGBM` · `Claude Code / LLM agents`
@@ -26,7 +20,3 @@ Previously: BP Mobile, System Technologies and AT Consulting.
 ## Kaggle
 
 Competitions Expert · highest rank **919 of 210K+** · Porto Seguro 40th of 5,156 teams · March ML Mania 2026 61st of 3,462.
-
-## Education
-
-Voronezh State University — BSc (2012–2016) and MSc (2016–2018), Fundamental Informatics and IT.
