@@ -2,7 +2,7 @@
 
 **Senior Data Scientist · 9+ years in Data Science and Machine Learning**
 
-I build production forecasting and decision systems for subscription mobile apps. At ALMUS I own the LTV forecasting system for 43 mobile apps; it runs daily on Databricks (GCP), writes to BigQuery and feeds user-acquisition decisions.
+At ALMUS, I work on LTV and revenue forecasting for subscription mobile apps. The forecasting system covers 43 apps and runs daily on Databricks (GCP); forecasts are written to BigQuery for user-acquisition decisions.
 
 [Email](mailto:vb.tdatas@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vitaliy-borzov-81b975174/) · [Kaggle](https://www.kaggle.com/digitalchaos666)
 
